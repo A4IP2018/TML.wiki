@@ -1,6 +1,6 @@
 <- <a href=https://github.com/A4IP2018/HomeworkManager/wiki/Cuprins>Inapoi la Cuprins</a>
 
-<h4 id="frontend">FrontEnd</h4>
+<h4>FrontEnd</h4>
 Responsabilitati:
 
 1. Responsive layout
@@ -10,7 +10,7 @@ Responsabilitati:
 5. Folosirea elementelor HTML5 (section, article, etc)
 6. Sa fie comod design-ul
 
-<h4 id="backend">BackEnd</h4>
+<h4>BackEnd</h4>
 Responsabilitati:
 
 1. Crearea logicii pe server pentru fiecare pagina
@@ -18,7 +18,7 @@ Responsabilitati:
 3. Legatura cu baza de date, baza de date in sine
 4. Comunicarea cu QA pentru crearea testelor
 
-<h4 id="qa">QA</h4>
+<h4>QA</h4>
 Responsabilitati:
 
 1. HTML/CSS validare
@@ -26,7 +26,7 @@ Responsabilitati:
 3. Testare de cod, posibil prin framework-uri de testare
 4. Integrare continua (vezi Travis)
 
-<h4 id="administrare">Administrare</h4>
+<h4>Administrare</h4>
 Responsabilitati:
 
 1. Merge conflicts
