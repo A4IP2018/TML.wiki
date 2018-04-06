@@ -1,3 +1,5 @@
+<- <a href=https://github.com/A4IP2018/HomeworkManager/wiki/Cuprins>Inapoi la Cuprins</a>
+
 Trello este o platforma de colaborare pe care membrii echipelor isi pot organiza task-urile, pentru a vedea cu usurinta ce elemente se afla in proces de dezvoltare, cine lucreaza la o anumita componenta si in ce stadiu se afla acel task.
 
 ##### Cum folosim aceasta platforma?
