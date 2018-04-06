@@ -1,3 +1,5 @@
+<- <a href=https://github.com/A4IP2018/HomeworkManager/wiki/Cuprins>Inapoi la Cuprins</a>
+
 ##### Descriere
 
 - Laravel este un framework PHP gratis si open-source bazat pe arhitecura **MVC**(Model-View-Controller)
