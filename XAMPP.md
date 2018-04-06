@@ -1,3 +1,5 @@
+<- <a href=https://github.com/A4IP2018/HomeworkManager/wiki/Cuprins>Inapoi la Cuprins</a>
+
 ##### Descriere
 
 - XAMPP este o distributie Apache gratuita folosita pentru crearea serverelor web locale.
