@@ -8,19 +8,49 @@ Numele proiectului: Platforma pentru colectare/comparare teme de laborator
 
 FUNCTIONALITATILE DE BAZA ALE PROIECTULUI:
 1. Publicarea temelor si stabilirea deadline-urilor
+
+    1.1 https://demo.moodle.net/course/view.php?id=2
+
+    1.2 https://demo.moodle.net/calendar/view.php?view=month&course=2
+
 2. Adaugarea membrilor, care participa la tema
 3. Uploadul temelor
+
+    3.1 Upload-ul de la PSGBD (doar ca functional si securizat)
+
 4. Compararea temelor atat automat, cat si manual
+
+    4.1 https://www.prepostseo.com/plagiarism-comparison-search
+
+    4.2 https://pmd.github.io/
+
 5. Generarea statisticilor asupra temelor
 6. Generarea rapoartelor
+
+    6.1 Velocity (HTML)
+
+    6.2 DynamicReports (PDF)
+
+    6.3 Apache POI (Word, Excel)
+
 7. Comunicarea intre autorul temei si profesor/profesori
+
+    7.1 https://demo.moodle.net/mod/forum/view.php?id=3
+
 8. Notare, oferire de feedback si request-uri pentru schimbari
  
 FUNCTIONALITATI OPTIONALE:
 1. Quizzes (asemanator cu blackboard.com)
 2. Votari
 3. Postare de cursuri aferente temelor, linkuri utile
+
+    3.1 exemplu: https://sites.google.com/site/fiicoursepa/
+
 4. Rulare de programe in sandbox, pentru evaluare automata
+
+    4.1 exemplu: evaluatorul la IP din anul 1
+
+    4.2 exemplu: evaluatorul de assignments de pe coursera
 
 DETALLI ORGANIZATORICE:
 
