@@ -11,6 +11,11 @@
 - **.env** este fisierul de configurare al aplicatiei, tot ceea ce inseamna parole secrete sau configurari se vor pune aici.
 - Atunci cand se aduce prima data proiectul, sau cineva face o modificare in **.env.example**, acest fisier **TREBUIE** copiat si pus in directorul proiectului sub numele de **.env**. Acest fisier **.env** NU se va comite, el este doar pentru configurarea locala.
 - Atunci cand cineva modifica **.env** si adauga o noua variabila, **TREBUIE** sa o adauge si in **.env.example**, **FARA** a specifica valoarea acelei variabile, deoarece **.env.example** este fisierul care se va comite pe server, **.env** este fisierul care ramane local.
+- Vom crea in phpMyAdmin o baza de date numita ip_project (conventie; nu schimbati numele !). Codificarea aleasa va fi utf8_unicode_ci. Gasiti codificarea fix in dreapta numelui tabelului (default e latin_swedish_ci, schimbati in ce am spus mai sus). Dupa ce ne-am facut baza de date
+- Mergem in fisierul .env si modificam urmatoarele randuri:
+DB_DATABASE=ip_project
+DB_USERNAME=root
+DB_PASSWORD=
 
 
 ##### Informatii folositoare
