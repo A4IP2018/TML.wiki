@@ -1,1 +1,1 @@
-Welcome to the HomeworkManager wiki!
+Welcome to the TML wiki!
